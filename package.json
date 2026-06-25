@@ -1,0 +1,25 @@
+{
+  "name": "deepseek-openai-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "mcp:browser": "tsx src/mcp/browser-server.ts",
+    "mcp:browser:dist": "node dist/mcp/browser-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.2",
+    "dotenv": "^16.4.5",
+    "openai": "^4.104.0",
+    "playwright": "^1.54.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
